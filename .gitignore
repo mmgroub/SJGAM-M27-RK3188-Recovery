@@ -1,0 +1,10 @@
+# Ignore large firmware images, archives, and extracted ROM/emulator folders
+*.img
+*.rar
+*.7z
+*.zip
+*.bin
+*.exe
+M27-Clean/
+M27-Clean.7z/
+pull_m27.py
